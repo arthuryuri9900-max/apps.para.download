@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "name": "Apps para baixar",
+    "source": "links do Google Play (ajuste se necessário)"
+  },
+  "apps": [
+    {"name": "24h", "category": "Apps de Corrida", "playUrl": "https://play.google.com/store/search?q=24h"},
+    {"name": "inDrive", "category": "Apps de Corrida", "playUrl": "https://play.google.com/store/search?q=inDrive"},
+    {"name": "99 Driver", "category": "Apps de Corrida", "playUrl": "https://play.google.com/store/search?q=99%20Driver"},
+    {"name": "Waze", "category": "Apps de Corrida", "playUrl": "https://play.google.com/store/apps/details?id=com.waze"},
+
+    {"name": "Instagram", "category": "Redes Sociais", "playUrl": "https://play.google.com/store/apps/details?id=com.instagram.android"},
+    {"name": "TikTok", "category": "Redes Sociais", "playUrl": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically"},
+    {"name": "WhatsApp", "category": "Redes Sociais", "playUrl": "https://play.google.com/store/apps/details?id=com.whatsapp"},
+    {"name": "Spotify", "category": "Redes Sociais", "playUrl": "https://play.google.com/store/apps/details?id=com.spotify.music"},
+    {"name": "Discord", "category": "Redes Sociais", "playUrl": "https://play.google.com/store/apps/details?id=com.discord"},
+    {"name": "Telegram", "category": "Redes Sociais", "playUrl": "https://play.google.com/store/apps/details?id=org.telegram.messenger"},
+
+    {"name": "Dola", "category": "Inteligência Artificial", "playUrl": "https://play.google.com/store/search?q=Dola%20app"},
+    {"name": "ChatGPT", "category": "Inteligência Artificial", "playUrl": "https://play.google.com/store/apps/details?id=com.openai.chatgpt"},
+
+    {"name": "Quero Delivery", "category": "Delivery", "playUrl": "https://play.google.com/store/search?q=Quero%20Delivery"},
+    {"name": "iFood", "category": "Delivery", "playUrl": "https://play.google.com/store/apps/details?id=br.com.ifood.ifood"},
+
+    {"name": "Caixa Econômica Federal", "category": "Bancos e Compras", "playUrl": "https://play.google.com/store/search?q=Caixa%20Econ%C3%B4mica%20Federal%20app"},
+    {"name": "Inter", "category": "Bancos e Compras", "playUrl": "https://play.google.com/store/search?q=Banco%20Inter"},
+    {"name": "Shopee", "category": "Bancos e Compras", "playUrl": "https://play.google.com/store/apps/details?id=com.shopee.id"},
+
+    {"name": "Free Fire", "category": "Jogos", "playUrl": "https://play.google.com/store/apps/details?id=com.dts.freefireth"},
+    {"name": "Block Blast", "category": "Jogos", "playUrl": "https://play.google.com/store/search?q=Block%20Blast"},
+    {"name": "Minecraft", "category": "Jogos", "playUrl": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe"},
+    {"name": "Paper.io", "category": "Jogos", "playUrl": "https://play.google.com/store/search?q=paper.io"},
+    {"name": "Brawl Stars", "category": "Jogos", "playUrl": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars"},
+    {"name": "Clash Royale", "category": "Jogos", "playUrl": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale"},
+    {"name": "Genshin Impact", "category": "Jogos", "playUrl": "https://play.google.com/store/apps/details?id=com.HoYoverse.GenshinImpact"},
+
+    {"name": "ZArchiver", "category": "Apps Gerais", "playUrl": "https://play.google.com/store/search?q=ZArchiver"},
+    {"name": "Epson iPrint", "category": "Apps Gerais", "playUrl": "https://play.google.com/store/search?q=Epson%20iPrint"},
+    {"name": "Hapvida", "category": "Apps Gerais", "playUrl": "https://play.google.com/store/search?q=Hapvida%20app"},
+    {"name": "Vivo", "category": "Apps Gerais", "playUrl": "https://play.google.com/store/search?q=Vivo%20app"},
+    {"name": "Netflix", "category": "Apps Gerais", "playUrl": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient"},
+    {"name": "Lightroom", "category": "Apps Gerais", "playUrl": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile"},
+    {"name": "CapCut", "category": "Apps Gerais", "playUrl": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas"}
+  ]
+}
+
